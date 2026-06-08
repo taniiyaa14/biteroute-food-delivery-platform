@@ -109,7 +109,7 @@ Clone the repository:
 
 ```bash
 git clone https://github.com/taniiyaa14/biteroute-food-delivery-platform.git
-cd BiteRoute
+cd biteroute-food-delivery-platform
 ```
 
 ## Local Development
