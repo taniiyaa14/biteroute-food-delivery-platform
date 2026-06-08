@@ -108,7 +108,7 @@ Using Django Channels and WebSockets:
 Clone the repository:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/taniiyaa14/biteroute-food-delivery-platform.git
 cd BiteRoute
 ```
 
